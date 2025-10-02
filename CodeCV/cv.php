@@ -1,7 +1,6 @@
 <?php
 // Thông tin cá nhân
-$name = "Minh Phước";
-$title = "PHP Student / Future PHP Developer";
+$name = "Võ Hoàng Minh Phước";
 $phone = "0935172146";
 $email = "minhphuoc2411@gmail.com";
 $address = "Huế, Việt Nam";
@@ -14,19 +13,19 @@ $skills = [
   "HTML/CSS",
 ];
 
-// Education
+// Học vấn
 $education = [
-  "degree" => "Hue University of Sciences",
+  "degree" => "Đại học Khoa học Huế",
   "year"   => "2022 - 2026"
 ];
 
-// Career Objective
+// Mục tiêu nghề nghiệp
 $careerObjective = "Mong muốn trở thành lập trình viên PHP chuyên nghiệp, 
 có thể tham gia phát triển các hệ thống web quy mô lớn, 
 áp dụng các kỹ năng lập trình và kiến thức về cơ sở dữ liệu để mang lại giá trị cho doanh nghiệp 
 và đồng thời trau dồi bản thân.";
 
-// Projects
+// Dự án
 $projects = [
   [
     "name" => "Website Quản lý Sinh viên",
@@ -39,7 +38,7 @@ $projects = [
 ];
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
   <meta charset="UTF-8">
   <title>CV - <?php echo $name; ?></title>
@@ -55,7 +54,7 @@ $projects = [
     .container {
       display: flex;
       width: 900px; 
-      min-height: 150vh; 
+      min-height: 140vh; 
       background: #fff;
       box-shadow: 0 0 15px rgba(0,0,0,0.3);
       border-radius: 8px;
@@ -109,14 +108,14 @@ $projects = [
 <div class="container">
   <!-- Sidebar -->
   <div class="sidebar">
-    <h3>Personal Info</h3>
+    <h3>Thông tin cá nhân</h3>
     <p>📞 <?php echo $phone; ?></p>
     <p>📧 <a href="mailto:<?php echo $email; ?>"><?php echo $email; ?></a></p>
     <p>📍 <?php echo $address; ?></p>
-    <p class="info-label">Date of birth</p>
+    <p class="info-label">Ngày sinh</p>
     <p><b><?php echo $dob; ?></b></p>
 
-    <h3>Skills</h3>
+    <h3>Kỹ năng</h3>
     <ul>
       <?php foreach($skills as $skill): ?>
         <li>⭕ <?php echo $skill; ?></li>
@@ -127,16 +126,16 @@ $projects = [
   <!-- Main -->
   <div class="main">
     <h1><?php echo $name; ?></h1>
-    <p><i><?php echo $title; ?></i></p>
+    
 
-    <h2>Career Objective</h2>
+    <h2>Mục tiêu nghề nghiệp</h2>
     <p><?php echo $careerObjective; ?></p>
 
-    <h2>Education</h2>
+    <h2>Học vấn</h2>
     <p><b><?php echo $education["degree"]; ?></b><br>
     <?php echo $education["year"]; ?></p>
 
-    <h2>Projects</h2>
+    <h2>Dự án</h2>
     <?php foreach($projects as $project): ?>
       <div class="project">
         <p><b><?php echo $project["name"]; ?></b></p>
